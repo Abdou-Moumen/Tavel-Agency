@@ -1,0 +1,30 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Orders extends Model
+{
+    use HasFactory;
+
+    public function client()
+    {
+        return $this->belongsToMany(Client::class);
+    }
+
+    public function images(){
+        return $this->hasMany(PassportImage::class);
+    }
+
+
+    public function notification(){
+        return $this->hasMany(Notification::class);
+    }
+
+    public function orderpayments(){
+        return $this->hasMany(OrderPayment::class);
+    }
+
+}
