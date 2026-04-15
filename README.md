@@ -47,5 +47,3 @@ TravelDesk is a web-based management system built for travel agency administrato
 | Authentication | Laravel Sanctum (API tokens) |
 | Styling | Bootstrap 5 / Tailwind CSS *(choose one)* |
 | State Management | React Context API |
-
-## 📂 Project Structure
